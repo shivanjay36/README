@@ -1,0 +1,19 @@
+.quality-distribution {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.quality-distribution h4 {
+  margin: 0 0 16px 0;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.chart-wrapper {
+  height: 250px;
+  position: relative;
+}
+

@@ -1,0 +1,85 @@
+.in-depth-analysis {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.in-depth-analysis h4 {
+  margin: 0 0 20px 0;
+  color: #333;
+  font-size: 1.2rem;
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 8px;
+}
+
+.analysis-section {
+  margin-bottom: 20px;
+}
+
+.analysis-section:last-child {
+  margin-bottom: 0;
+}
+
+.analysis-section h5 {
+  margin: 0 0 12px 0;
+  color: #555;
+  font-size: 1rem;
+}
+
+.analysis-section ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.analysis-section li {
+  margin-bottom: 8px;
+  line-height: 1.5;
+  color: #666;
+}
+
+.analysis-section.risks {
+  background: rgba(244, 67, 54, 0.05);
+  padding: 12px;
+  border-radius: 8px;
+  border-left: 3px solid #f44336;
+}
+
+.contributors-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contributor-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: #f8f9fa;
+  border-radius: 6px;
+}
+
+.contributor-param {
+  font-weight: 500;
+  color: #333;
+  text-transform: capitalize;
+}
+
+.contributor-impact {
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.contributor-impact.positive {
+  background: rgba(76, 175, 80, 0.2);
+  color: #4caf50;
+}
+
+.contributor-impact.negative {
+  background: rgba(244, 67, 54, 0.2);
+  color: #f44336;
+}
+

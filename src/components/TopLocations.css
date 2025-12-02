@@ -1,0 +1,157 @@
+.top-locations {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.top-locations h3 {
+  margin: 0 0 16px 0;
+  color: #333;
+  font-size: 1.2rem;
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 8px;
+}
+
+.no-data {
+  text-align: center;
+  color: #666;
+  padding: 20px;
+}
+
+.locations-table {
+  overflow-x: auto;
+}
+
+.locations-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.locations-table thead {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.locations-table th {
+  padding: 12px 8px;
+  text-align: left;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.locations-table tbody tr {
+  border-bottom: 1px solid #e0e0e0;
+  transition: background 0.2s;
+}
+
+.locations-table tbody tr:hover {
+  background: #f8f9fa;
+}
+
+.locations-table tbody tr.top-rank {
+  background: linear-gradient(90deg, rgba(255, 215, 0, 0.1), transparent);
+  border-left: 3px solid #ffd700;
+}
+
+.locations-table td {
+  padding: 12px 8px;
+  font-size: 0.9rem;
+}
+
+.rank-cell {
+  text-align: center;
+  width: 60px;
+}
+
+.rank-badge {
+  display: inline-block;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.rank-1 {
+  color: #ffd700;
+}
+
+.rank-2 {
+  color: #c0c0c0;
+}
+
+.rank-3 {
+  color: #cd7f32;
+}
+
+.coord-cell {
+  font-family: 'Courier New', monospace;
+  color: #666;
+  font-size: 0.85rem;
+}
+
+.quality-cell,
+.quantity-cell {
+  text-align: center;
+}
+
+.quality-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.quality-high {
+  background: #4caf50;
+  color: white;
+}
+
+.quality-med {
+  background: #ffc107;
+  color: #333;
+}
+
+.quality-low {
+  background: #f44336;
+  color: white;
+}
+
+.quantity-value {
+  font-weight: 600;
+  color: #667eea;
+}
+
+.score-cell {
+  width: 150px;
+}
+
+.score-bar {
+  position: relative;
+  height: 24px;
+  background: #e0e0e0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.score-fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  border-radius: 12px;
+  transition: width 0.3s ease;
+}
+
+.score-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #333;
+  z-index: 1;
+}
+

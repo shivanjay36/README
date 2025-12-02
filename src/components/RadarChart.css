@@ -1,0 +1,25 @@
+.radar-chart-container {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.radar-chart-container h4 {
+  margin: 0 0 8px 0;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.radar-description {
+  margin: 0 0 16px 0;
+  color: #666;
+  font-size: 0.85rem;
+}
+
+.radar-chart-wrapper {
+  height: 350px;
+  position: relative;
+}
+
